@@ -25,7 +25,7 @@ const featuredPublications = publications
         </button>
         <div class="bio-more" id="bio-more" hidden>
           <p>
-            My work has increasingly been shaped by one question: what happens when AI systems face situations they weren't prepared for? I first explored this through <a href="https://arxiv.org/abs/2610.05870" target="_blank" rel="noopener">multimedia authenticity detection</a> and <a href="https://github.com/Sarim-MBZUAI/prompt_sensitivity" target="_blank" rel="noopener">vision-language robustness</a>, studying where models fail and how reliably they distinguish genuine information from manipulation. This interest became more practical while developing <a href="https://www.etihad.com/en-ae/help" target="_blank" rel="noopener">Etihad Airways' now-live conversational agent</a>, where I worked across retrieval, planning, structured response generation, and real-time voice integration. Building an agent that customers could actually use also meant understanding how it might fail, which led me to develop a <em>UserLM</em> to stress-test its behavior before deployment. That same curiosity now drives my research. In <em><a href="https://arxiv.org/abs/2610.08773" target="_blank" rel="noopener">AdvSim2Real</a></em>, a collaboration with <strong>Amazon</strong>, I explore how agents can become more robust by learning from adaptive adversaries in simulated environments. In <em>PERSUADE</em>, I study a different kind of vulnerability: how LLMs influence one another through persuasion in multi-turn debates. Although these projects span different areas, they follow a common thread: moving beyond what AI systems can do to understand how they behave, fail, and improve under pressure.
+            My work has increasingly been shaped by one question: what happens when AI systems face situations they weren't prepared for? I first explored this through <a href="https://arxiv.org/abs/2610.05870" target="_blank" rel="noopener">multimedia authenticity detection</a> and <a href="https://github.com/Sarim-MBZUAI/prompt_sensitivity" target="_blank" rel="noopener">vision-language robustness</a>, studying where models fail and how reliably they distinguish genuine information from manipulation. This interest became more practical while developing <img class="bio-logo" src="/images/news/etihad.png" alt="" loading="lazy" /><a href="https://www.etihad.com/en-ae/help" target="_blank" rel="noopener">Etihad Airways' now-live conversational agent</a>, where I worked across retrieval, planning, structured response generation, and real-time voice integration. Building an agent that customers could actually use also meant understanding how it might fail, which led me to develop a <em>UserLM</em> to stress-test its behavior before deployment. That same curiosity now drives my research. In <em><a href="https://arxiv.org/abs/2610.08773" target="_blank" rel="noopener">AdvSim2Real</a></em>, a collaboration with <img class="bio-logo" src="/images/news/amazon.png" alt="" loading="lazy" /><strong>Amazon</strong>, I explore how agents can become more robust by learning from adaptive adversaries in simulated environments. In <em>PERSUADE</em>, I study a different kind of vulnerability: how LLMs influence one another through persuasion in multi-turn debates. Although these projects span different areas, they follow a common thread: moving beyond what AI systems can do to understand how they behave, fail, and improve under pressure.
           </p>
           <p>
             Previously, I completed an MSc by Research in Computer Vision at MBZUAI under the supervision of <a href="https://mbzuai.ac.ae/study/faculty/mohammad-yaqub/" target="_blank" rel="noopener">Dr. Mohammad Yaqub</a>. Before that, I earned a BTech in Mechanical Engineering from <a href="https://jmi.ac.in/" target="_blank" rel="noopener">Jamia Millia Islamia</a> and worked on autonomous-vehicle research at <a href="https://www.iiitd.ac.in/" target="_blank" rel="noopener">IIIT Delhi</a> under <a href="https://www.iiitd.ac.in/anands" target="_blank" rel="noopener">Dr. Saket Anand</a>.
@@ -355,6 +355,19 @@ const featuredPublications = publications
   .bio-more p {
     line-height: 1.75;
     margin-bottom: 1rem;
+  }
+  .bio-logo {
+    display: inline-block;
+    width: 1.05em;
+    height: 1.05em;
+    object-fit: contain;
+    vertical-align: -0.18em;
+    margin-right: 0.3em;
+    border-radius: 3px;
+  }
+  :global([data-theme="dark"]) .bio-logo {
+    background: #f4f4f4;
+    padding: 1px;
   }
   .bio-more p:last-child {
     margin-bottom: 0;
